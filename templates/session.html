@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaRealm — Juego</title>
+
+  <!-- ==================== TAILWIND ==================== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ==================== FUENTE ==================== -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ==================== CONFIG ==================== -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            darkbg: '#050b0f',
+            aqua: '#7fffd4',
+            turquoise: '#5eead4',
+            pastelBlue: '#a5f3fc',
+            pastelPurple: '#e9d5ff'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-darkbg text-pastelBlue" style="font-family: 'Space Grotesk', system-ui, sans-serif;">
+
+<!-- ==================== BACKGROUND ==================== -->
+<div class="fixed inset-0 -z-10 bg-gradient-to-br from-teal-500/10 via-cyan-400/5 to-purple-400/10"></div>
+
+<!-- ==================== TOP HUD ==================== -->
+<header class="fixed top-0 left-0 right-0 h-16 bg-black/40 backdrop-blur border-b border-white/10 flex items-center justify-between px-6">
+  <div class="flex items-center gap-4">
+    <span class="font-bold text-aqua">AquaRealm</span>
+    <span class="text-xs text-pastelBlue/50">Zona: Abismo Coral</span>
+  </div>
+
+  <div class="flex items-center gap-6 text-sm">
+    <div class="flex items-center gap-2">
+      <span>❤️</span><span>120</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span>✨</span><span>80</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span>💰</span><span>340</span>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== MAIN LAYOUT ==================== -->
+<main class="pt-20 px-6 pb-6 grid grid-cols-12 gap-6 min-h-screen">
+
+  <!-- ==================== LEFT PANEL ==================== -->
+  <aside class="col-span-12 md:col-span-3 bg-white/5 border border-white/10 rounded-2xl p-4 space-y-4">
+    <h2 class="font-semibold text-aqua">Personaje</h2>
+
+    <!-- Avatar Pixel Art -->
+    <div class="bg-black/40 rounded-xl p-4 flex justify-center">
+      <img src="https://placehold.co/128x128?text=PIXEL" alt="Avatar pixel art" class="image-rendering-pixelated" />
+    </div>
+
+    <!-- Stats -->
+    <div class="space-y-2 text-sm">
+      <p>Nivel: <span class="text-aqua">12</span></p>
+      <p>Clase: Explorador</p>
+      <p>Experiencia</p>
+      <div class="w-full h-2 bg-black/40 rounded-full overflow-hidden">
+        <div class="h-full w-2/3 bg-gradient-to-r from-aqua to-turquoise"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== GAME VIEW ==================== -->
+  <section class="col-span-12 md:col-span-6 bg-black/40 border border-white/10 rounded-2xl p-4 flex flex-col">
+    <h2 class="font-semibold text-aqua mb-4">Mundo</h2>
+
+    <!-- Pixel Art World -->
+    <div class="flex-1 bg-black rounded-xl flex items-center justify-center">
+      <img src="https://placehold.co/640x360?text=PIXEL+WORLD" alt="Mundo pixel art" class="image-rendering-pixelated" />
+    </div>
+
+    <!-- Action Bar -->
+    <div class="mt-4 grid grid-cols-5 gap-2">
+      <button class="h-12 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10">Q</button>
+      <button class="h-12 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10">W</button>
+      <button class="h-12 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10">E</button>
+      <button class="h-12 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10">R</button>
+      <button class="h-12 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10">⚔️</button>
+    </div>
+  </section>
+
+  <!-- ==================== RIGHT PANEL ==================== -->
+  <aside class="col-span-12 md:col-span-3 bg-white/5 border border-white/10 rounded-2xl p-4 flex flex-col">
+    <h2 class="font-semibold text-aqua mb-4">Inventario</h2>
+
+    <!-- Inventory Grid -->
+    <div class="grid grid-cols-4 gap-2 flex-1">
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+      <div class="aspect-square bg-black/40 rounded-lg"></div>
+    </div>
+
+    <!-- Chat -->
+    <div class="mt-4">
+      <input type="text" placeholder="Escribe en el chat..."
+        class="w-full rounded-xl bg-darkbg/60 border border-white/10 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-aqua/40" />
+    </div>
+  </aside>
+
+</main>
+
+</body>
+</html>
