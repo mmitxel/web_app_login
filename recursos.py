@@ -30,6 +30,7 @@ class Signup(Resource):
         content = render_template('signup.html')
         return make_response(content)
 
+
     def post(self):
         datos = request.form.to_dict()
         print(datos)
